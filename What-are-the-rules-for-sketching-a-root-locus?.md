@@ -8,4 +8,4 @@ I hope to be able to find the time to create a pencast on this topic, but in the
 
 (Don't just stop at the page links given here, explore the rest of these sites as well.)
 
-An additional tip: a benefit of having access to Matlab is that you can easily plot a root locus to see what the answer should be. Try looking up "`help rlocus`" for usage information. 
+An additional tip: a benefit of having access to MATLAB is that you can easily plot a root locus to see what the answer should be. Try looking up "`help rlocus`" for usage information. 
