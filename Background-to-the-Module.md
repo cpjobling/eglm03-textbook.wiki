@@ -21,7 +21,7 @@ This is a Wiki, and you can edit it to add new resources or explanations for you
 * How does the size of σd relate to the dominance of second order pole-pair?
 * What does the second order system response look like?
 * How is the second-order step response effected by an additional pole? (answered in the module)
-* How is the second-order step response effected by a * zero? (answered in the module)
+* How is the second-order step response effected by a zero? (answered in the module)
 
 ## Block diagram models
 
